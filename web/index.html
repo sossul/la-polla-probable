@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="El marcador exacto más probable de cada partido según Polymarket."
+    />
+    <title>La Polla Probable</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="background-shape shape-red" aria-hidden="true"></div>
+    <div class="background-shape shape-lime" aria-hidden="true"></div>
+    <div class="background-shape shape-wine" aria-hidden="true"></div>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="/"><span>LP</span> La Polla Probable</a>
+        <p>El dato simple para llenar tu polla.</p>
+      </header>
+
+      <section class="day-viewer" aria-live="polite">
+        <div class="day-header">
+          <button class="day-arrow" id="prev" aria-label="Día anterior">←</button>
+          <div>
+            <p class="day-kicker" id="day-kicker">Partidos del día</p>
+            <h1 id="day-title">Hoy</h1>
+          </div>
+          <button class="day-arrow" id="next" aria-label="Día siguiente">→</button>
+        </div>
+
+        <aside class="market-explainer">
+          <span class="explainer-icon" aria-hidden="true">i</span>
+          <p>
+            <strong>¿Qué significa “Cualquier otro resultado”?</strong>
+            Significa que al menos uno de los equipos marcará 4 goles o más,
+            como 4–0, 1–4 o 5–2. No es un único marcador concreto.
+          </p>
+        </aside>
+
+        <div class="match-grid" id="matches">
+          <div class="loading">Consultando Polymarket…</div>
+        </div>
+      </section>
+
+      <nav class="day-dots" id="dots" aria-label="Días disponibles"></nav>
+
+      <footer>
+        <span id="updated"></span>
+        <span>Datos de mercado, no una garantía de resultado.</span>
+      </footer>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
