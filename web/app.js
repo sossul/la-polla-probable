@@ -83,9 +83,9 @@ function renderMatch(match) {
       <div class="notice compact-notice">
         <span aria-hidden="true">ⓘ</span>
         <span>
-          Que algún equipo marque 4 goles o más reúne
+          <strong>“Cualquier otro resultado”</strong> reúne
           <strong>${formatPercent(match.aggregate_leader.probability)}%</strong>
-          en conjunto.
+          (algún equipo marca 4 goles o más).
         </span>
       </div>`
     : "";
